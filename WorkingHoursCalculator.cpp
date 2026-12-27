@@ -3,14 +3,14 @@
 
   Project Title : Employee Working Hour Calculator
   Description   : A simple C++ program that takes the employee's name, arrival and departure
-                  times, and compute the total working hours spent on his/her job on a 
+                  times, and computes the total working hours spent on his/her job on a 
 				  particular day.
 
   Created by    : Intan Suraya
   Date Created  : 19th February 2026
   Last Modified : 24th February 2026
  
-  © 2026 Intan Suraya. All rights reserved. 
+  Â© 2026 Intan Suraya. All rights reserved. 
   
  /*---------------------------------- PROGRAM STARTS HERE --------------------------------------*/
 
@@ -68,7 +68,7 @@ int main ()
 		displayTimeOnJob( arriveHour, arriveMin, arriveAM, departHour, departMin, departAM );
 		
 		// Ask user if he wants to run the program again
-		runProgramAgain( decision );		
+		runProgramAgain( decision );	
 		
 	}	
 	
